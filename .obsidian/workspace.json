@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03-Pointers-and-memory/04 realloc.md",
+                "file": "03-Pointers-and-memory/05 Dynamic Array.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "04 realloc"
+              "title": "05 Dynamic Array"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "03-Pointers-and-memory/04 realloc.md",
+                "file": "03-Pointers-and-memory/05 Dynamic Array.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "03-Pointers-and-memory/04 realloc.md",
+                "file": "03-Pointers-and-memory/05 Dynamic Array.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "03-Pointers-and-memory/04 realloc.md",
+                "file": "03-Pointers-and-memory/05 Dynamic Array.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,8 +190,13 @@
   },
   "active": "826a83398b517cc6",
   "lastOpenFiles": [
-    "03-Pointers-and-memory/03 malloc e free.md",
+    "01-Fundamentals/01 Types/03 pointers.md",
+    "03-Pointers-and-memory/05 Dynamic Array.md",
+    "01-Fundamentals/01 Types/02 Size_t.md",
+    "01-Fundamentals/01 Types/01 Unsigned int.md",
+    "01-Fundamentals/01 Types",
     "03-Pointers-and-memory/04 realloc.md",
+    "03-Pointers-and-memory/03 malloc e free.md",
     "03-Pointers-and-memory/02 Array estático e porque não basta.md",
     "03-Pointers-and-memory/01 Memória.md",
     "03-Pointers-and-memory",
