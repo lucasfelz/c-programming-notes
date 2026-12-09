@@ -190,9 +190,9 @@
   },
   "active": "826a83398b517cc6",
   "lastOpenFiles": [
-    "01-Fundamentals/01 Types/03 pointers.md",
-    "03-Pointers-and-memory/05 Dynamic Array.md",
     "01-Fundamentals/01 Types/02 Size_t.md",
+    "03-Pointers-and-memory/05 Dynamic Array.md",
+    "01-Fundamentals/01 Types/03 pointers.md",
     "01-Fundamentals/01 Types/01 Unsigned int.md",
     "01-Fundamentals/01 Types",
     "03-Pointers-and-memory/04 realloc.md",
