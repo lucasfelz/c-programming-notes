@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main() {
+
+  // aula 15 - criando variaveis e lendo caacteres do teclado com a funcao getchar
+  char sexo;
+
+  printf("\n\tDigite f para feminino ou m para maculino: ");
+  sexo = getchar(); // get char retorna um int - codigo da ASCII
+  printf("%d\n", sexo);
+
+
+  return 0;
+  }
