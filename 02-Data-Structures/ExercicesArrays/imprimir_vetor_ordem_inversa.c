@@ -28,7 +28,26 @@ int main(){
 
     if( c == 0){
         return 0;
-    } else if (c == 1){
+    } else if (c == 1) {
+        printf("\n");
+        for (i = 0; i < 10; i++) {
+            printf("%d ", vet[i]);
+            printf("\n");
+        }
+    } else if (c == 2) {
+        printf("\n");
+        for (i = 9; i >= 0; i--) {
+            printf("%d ", vet[i]);
+            printf("\n");
+        }
+    } else {
+        printf("\n");
+        printf("Opcao invalida. Por favor selecione uma opcao valida.");
+    }
+    
+    }
+
+/*    } else if (c == 1){
         printf("vet[10] = {%d, %d, %d, %d, %d, %d, %d, %d, %d, %d}\n", vet[0], vet[1], vet[2], vet[3], vet[4],
                 vet[5], vet[6], vet[7], vet[8], vet[9]);
     } else if (c == 2) {
@@ -37,6 +56,8 @@ int main(){
 
         }
     }
+*/
+    
 
     return 0;
 }
