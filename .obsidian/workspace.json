@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "04-GCC/01-How-good-is-GCC-at-finding-errors?.md",
+                "file": "02-Data-Structures/Array-Bidimensional/Como ler uma matriz (array bidimensional) do teclado com a linguagem C.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01-How-good-is-GCC-at-finding-errors?"
+              "title": "Como ler uma matriz (array bidimensional) do teclado com a linguagem C"
             }
           }
         ]
@@ -190,8 +190,13 @@
   },
   "active": "826a83398b517cc6",
   "lastOpenFiles": [
-    "03-Pointers-and-memory/05 Dynamic Array.md",
+    "02-Data-Structures/Array-Bidimensional/Como imprimir o conteudo de uma matriz (array bidimensional).md",
+    "02-Data-Structures/Array-Bidimensional/Como ler uma matriz (array bidimensional) do teclado com a linguagem C.md",
+    "02-Data-Structures/Array-Bidimensional/Bidimensional-Array.md",
+    "02-Data-Structures/Array-Bidimensional",
+    "02-Data-Structures/Array-Unidimensional",
     "04-GCC/01-How-good-is-GCC-at-finding-errors?.md",
+    "03-Pointers-and-memory/05 Dynamic Array.md",
     "04-GCC",
     "while_loops",
     "while_loops.c",
@@ -206,7 +211,6 @@
     "03-Pointers-and-memory/02 Array estático e porque não basta.md",
     "03-Pointers-and-memory/01 Memória.md",
     "03-Pointers-and-memory",
-    "02-Functions",
-    "01-Fundamentals"
+    "02-Functions"
   ]
 }
