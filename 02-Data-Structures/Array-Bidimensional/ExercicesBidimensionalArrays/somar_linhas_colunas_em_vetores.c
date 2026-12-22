@@ -12,7 +12,7 @@ int main() {
    * linhas e qual é a soma das colunas;
    */
   int i, line, column, soma;
-  int mat_a[5][10], somaLinha[5], somaColuna[10];
+  int mat_a[5][10], somaLinha[5], somaColuna[10] = {0};
 
   srand(time(NULL));
 
@@ -70,7 +70,7 @@ int main() {
 
   printf("\n\nSoma das colunas: ");
 
-  for (line = 0; line < 10; line++) {
+  for (column = 0; column < 10; column++) {
 
     printf("%d ", somaColuna[column]);
   }
