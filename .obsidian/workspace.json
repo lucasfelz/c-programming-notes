@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02-Data-Structures/Array-Bidimensional/Como ler uma matriz (array bidimensional) do teclado com a linguagem C.md",
+                "file": "05-Strings-in-C/Strings-in-C-programming-language.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Como ler uma matriz (array bidimensional) do teclado com a linguagem C"
+              "title": "Strings-in-C-programming-language"
             }
           }
         ]
@@ -190,8 +190,9 @@
   },
   "active": "826a83398b517cc6",
   "lastOpenFiles": [
-    "02-Data-Structures/Array-Bidimensional/Como imprimir o conteudo de uma matriz (array bidimensional).md",
     "02-Data-Structures/Array-Bidimensional/Como ler uma matriz (array bidimensional) do teclado com a linguagem C.md",
+    "file:/home/lucasfelz/Downloads/yoruha_preferencias_intimas.md",
+    "02-Data-Structures/Array-Bidimensional/Como imprimir o conteudo de uma matriz (array bidimensional).md",
     "02-Data-Structures/Array-Bidimensional/Bidimensional-Array.md",
     "02-Data-Structures/Array-Bidimensional",
     "02-Data-Structures/Array-Unidimensional",
