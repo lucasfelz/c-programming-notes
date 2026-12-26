@@ -43,19 +43,18 @@ A multiplicacao nao pode acontecer antes de fatorial(n - 1) retornar. Por isso c
 
 No momento mais profundo a pilha está assim:
 
-endereços altos
-┌────────────────────┐
-│ main               │
-├────────────────────┤
-│ fatorial(n=4)      │  espera fatorial(3)
-├────────────────────┤
-│ fatorial(n=3)      │  espera fatorial(2)
-├────────────────────┤
-│ fatorial(n=2)      │  espera fatorial(1)
-├────────────────────┤
-│ fatorial(n=1)      │  ← rsp (caso base)
-└────────────────────┘
-endereços baixos
+      empilha ↑                 ↓ desempilha
+┌───────────────┐
+│ fatorial(1)   │  ← topo (rsp): retorna 1 primeiro
+├───────────────┤
+│ fatorial(2)   │  retorna 2 * 1 = 2
+├───────────────┤
+│ fatorial(3)   │  retorna 3 * 2 = 6
+├───────────────┤
+│ fatorial(4)   │  retorna 4 * 6 = 24
+├───────────────┤
+│ main          │  ← base
+└───────────────┘
 
 ### Subida (desempilhamento)
 
