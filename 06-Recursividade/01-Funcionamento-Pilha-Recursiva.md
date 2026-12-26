@@ -43,6 +43,7 @@ A multiplicacao nao pode acontecer antes de fatorial(n - 1) retornar. Por isso c
 
 No momento mais profundo a pilha está assim:
 
+```text
       empilha ↑                 ↓ desempilha
 ┌───────────────┐
 │ fatorial(1)   │  ← topo (rsp): retorna 1 primeiro
@@ -55,7 +56,7 @@ No momento mais profundo a pilha está assim:
 ├───────────────┤
 │ main          │  ← base
 └───────────────┘
-
+```
 ### Subida (desempilhamento)
 
 ```
